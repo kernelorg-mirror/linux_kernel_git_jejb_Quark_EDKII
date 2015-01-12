@@ -1,4 +1,5 @@
 /** @file
+
   The Infineon SLB9645 TPM ACPI definition block.
   Provides TPM device info. and TPM presence check only.
 
@@ -48,12 +49,10 @@ Device (TPM)
 
   //
   // Return the resource consumed by TPM device.
-  // Quark validated ACPI compiler does not support ACPI 5.0.
-  // Hence comment out _CRS!
   //
-  //Name (_CRS, ResourceTemplate () {
-  //  I2cSerialBus (0x20, ControllerInitiated, 0x00061A80, AddressingMode7Bit, "\_SB.TPM", 0, ResourceConsumer,,)
-  //})
+  Name (_CRS, ResourceTemplate () {
+    I2cSerialBus (0x20, ControllerInitiated, 0x00061A80, AddressingMode7Bit, "\\_SB.PCI0.GIP0.I2C_", 0, ResourceConsumer,,)
+  })
 
   //
   // Check if TPM present.
