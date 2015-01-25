@@ -1,0 +1,7 @@
+Build
+Conf
+Report.log
+edksetup.sh
+*.d
+*.o
+*~
