@@ -1,0 +1,6 @@
+[submodule ".module/edk2"]
+	path = .module/edk2
+	url = git://github.com/tianocore/edk2
+[submodule "FatPkg"]
+	path = FatPkg
+	url = git://github.com/tianocore/edk2-FatPkg
